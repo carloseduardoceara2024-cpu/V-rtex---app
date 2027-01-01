@@ -73,7 +73,7 @@ object VortexConnection {
 
         val listeners = Settings.Secure.getString(
             context.contentResolver,
-            Settings.Secure.ENABLED_NOTIFICATION_LISTENERS
+            "enabled_notification_listeners"
         ) ?: ""
 
         val notificationAccess = listeners
